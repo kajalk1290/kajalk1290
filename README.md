@@ -95,26 +95,26 @@ role      : Data Analyst & Machine Learning Enthusiast
 
 ## 📈 GitHub Stats
 
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=kajalk1290&show_icons=true&theme=tokyonight"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kajalk1290&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
-## 🔥 GitHub Streak
+<br/>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=kajalk1290&theme=tokyonight"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saksham-mishra24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=6AD3F7&icon_color=6AD3F7&text_color=a9b1d6&count_private=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=saksham-mishra24&theme=tokyonight&hide_border=true&background=1a1b27&stroke=6AD3F7&ring=6AD3F7&fire=FF6D00&currStreakLabel=6AD3F7&sideLabels=a9b1d6&dates=a9b1d6&currStreakNum=ffffff"/>
+
+<br/><br/>
+
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham-mishra24&layout=donut&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=6AD3F7&text_color=a9b1d6"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saksham-mishra24&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=6AD3F7&line=6AD3F7&point=ffffff&area=true&area_color=6AD3F7" width="95%"/>
 
 </div>
 
----
+<br/>
 
+---
 ## 🐍 Contribution Snake
 
 <br/>
